@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SuruListesi</class>
+ <widget class="QWidget" name="SuruListesi">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Küçükbaş Hayvan Sürü Listesi</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   
+   <!-- Geri Butonu -->
+   <item>
+    <widget class="QPushButton" name="btnGeri_2">
+     <property name="maximumSize">
+      <size>
+       <width>80</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="text">
+      <string>← Geri</string>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Başlık -->
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="styleSheet">
+      <string>font-weight: bold; font-size: 18pt;</string>
+     </property>
+     <property name="text">
+      <string>Küçükbaş Hayvan Sürü Listesi</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Form Alanları: AnimalID, DogumTarihi, Cinsiyet, Kilo, Irk, YasGrubu -->
+   <item>
+    <layout class="QFormLayout" name="formLayout">
+     <item row="0" column="0">
+      <widget class="QLabel" name="labelAnimalID">
+       <property name="text">
+        <string>Hayvan ID:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="lineAnimalID"/>
+     </item>
+     
+     <item row="1" column="0">
+      <widget class="QLabel" name="labelDogumTarihi">
+       <property name="text">
+        <string>Doğum Tarihi:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QDateEdit" name="dateDogumTarihi">
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+
+     <item row="2" column="0">
+      <widget class="QLabel" name="labelCinsiyet">
+       <property name="text">
+        <string>Cinsiyet:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="comboCinsiyet"/>
+     </item>
+
+     <item row="3" column="0">
+      <widget class="QLabel" name="labelKilo">
+       <property name="text">
+        <string>Kilo (kg):</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLineEdit" name="lineKilo"/>
+     </item>
+
+     <item row="4" column="0">
+      <widget class="QLabel" name="labelIrk">
+       <property name="text">
+        <string>Irk:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QLineEdit" name="lineIrk"/>
+     </item>
+
+     <item row="5" column="0">
+      <widget class="QLabel" name="labelYasGrubu">
+       <property name="text">
+        <string>Yaş Grubu:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="1">
+      <widget class="QComboBox" name="comboYasGrubu"/>
+     </item>
+    </layout>
+   </item>
+
+   <!-- Butonlar -->
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item>
+      <widget class="QPushButton" name="btnYeniHayvan">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Ekle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnSil">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Sil</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnGuncelle">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Güncelle</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <!-- Hayvan Tablosu -->
+   <item>
+    <widget class="QTableWidget" name="tableSuru">
+     <property name="rowCount">
+      <number>0</number>
+     </property>
+     <property name="columnCount">
+      <number>6</number>
+     </property>
+     <column>
+      <property name="text">
+       <string>Hayvan ID</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Doğum Tarihi</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Cinsiyet</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Kilo (kg)</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Irk</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Yaş Grubu</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+
+   <!-- Durum Mesajı -->
+   <item>
+    <widget class="QLabel" name="labelMessage">
+     <property name="styleSheet">
+      <string>color: green;</string>
+     </property>
+     <property name="text">
+      <string></string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

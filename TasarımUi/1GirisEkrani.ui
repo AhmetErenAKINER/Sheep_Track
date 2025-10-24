@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GirisEkrani</class>
+ <widget class="QWidget" name="GirisEkrani">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Küçükbaş Takip - Giriş</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <!-- Başlık -->
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="styleSheet">
+      <string>font-weight: bold; font-size: 20pt;</string>
+     </property>
+     <property name="text">
+      <string>Küçükbaş Takip Sistemi</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Kullanıcı Adı -->
+   <item>
+    <widget class="QLabel" name="labelUsername">
+     <property name="styleSheet">
+      <string>font-size: 12pt;</string>
+     </property>
+     <property name="text">
+      <string>Kullanıcı Adı:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineUsername">
+     <property name="minimumHeight">
+      <number>35</number>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>10</pointsize>
+      </font>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Şifre -->
+   <item>
+    <widget class="QLabel" name="labelPassword">
+     <property name="styleSheet">
+      <string>font-size: 12pt;</string>
+     </property>
+     <property name="text">
+      <string>Şifre:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="linePassword">
+     <property name="minimumHeight">
+      <number>35</number>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>10</pointsize>
+      </font>
+     </property>
+     <property name="echoMode">
+      <enum>QLineEdit::Password</enum>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Giriş Butonu -->
+   <item>
+    <widget class="QPushButton" name="btnLogin">
+     <property name="minimumSize">
+      <size>
+       <width>120</width>
+       <height>40</height>
+      </size>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>11</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Giriş Yap</string>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Hata Mesajı -->
+   <item>
+    <widget class="QLabel" name="labelError">
+     <property name="styleSheet">
+      <string>color: red; font-size: 10pt;</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

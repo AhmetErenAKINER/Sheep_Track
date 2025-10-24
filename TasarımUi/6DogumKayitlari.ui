@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DogumKayitlari</class>
+ <widget class="QWidget" name="DogumKayitlari">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Doğum Kayıtları</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <item>
+    <widget class="QPushButton" name="btnGeri_2">
+     <property name="maximumSize">
+      <size>
+       <width>80</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="text">
+      <string>← Geri</string>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="styleSheet">
+      <string>font-weight: bold; font-size: 16pt;</string>
+     </property>
+     <property name="text">
+      <string>Doğum Kayıtları (1 Yaş Altı)</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Form Alanları -->
+   <item>
+    <layout class="QFormLayout" name="formLayout">
+
+     <item row="0" column="0">
+      <widget class="QLabel" name="labelAnneID">
+       <property name="text">
+        <string>Anne ID:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QComboBox" name="comboAnneID"/>
+     </item>
+
+     <item row="1" column="0">
+      <widget class="QLabel" name="labelDogumTarihi">
+       <property name="text">
+        <string>Doğum Tarihi:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QDateEdit" name="dateDogumTarihi">
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+
+     <item row="2" column="0">
+      <widget class="QLabel" name="labelYavruSayisi">
+       <property name="text">
+        <string>Yavru Sayısı:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QSpinBox" name="spinYavruSayisi"/>
+     </item>
+
+     <item row="3" column="0">
+      <widget class="QLabel" name="labelAciklama">
+       <property name="text">
+        <string>Açıklama:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLineEdit" name="lineAciklama"/>
+     </item>
+
+    </layout>
+   </item>
+
+   <!-- Butonlar -->
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item>
+      <widget class="QPushButton" name="btnYeniKayit">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Ekle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnSil">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Sil</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnGuncelle">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Güncelle</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <!-- Kayıt Tablosu -->
+   <item>
+    <widget class="QTableWidget" name="tableDogum">
+     <property name="rowCount">
+      <number>0</number>
+     </property>
+     <property name="columnCount">
+      <number>5</number>
+     </property>
+     <column>
+      <property name="text">
+       <string>Kayıt ID</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Anne ID</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Doğum Tarihi</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Yavru Sayısı</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Açıklama</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+
+   <!-- Durum Mesajı -->
+   <item>
+    <widget class="QLabel" name="labelMessage">
+     <property name="styleSheet">
+      <string>color: green;</string>
+     </property>
+     <property name="text">
+      <string></string>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
